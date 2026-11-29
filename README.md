@@ -126,9 +126,3 @@ El aprendizaje se desarrollará mediante:
 * Mantener una actitud de aprendizaje y trabajo colaborativo.
 
 ---
-
-## ¡Bienvenidos!
-
-Esperamos que este curso les permita fortalecer sus habilidades de análisis, lógica y programación, proporcionándoles una base sólida para asignaturas avanzadas y para el desarrollo profesional en el ámbito de la informática.
-
-**¡Mucho éxito durante este período académico!**
