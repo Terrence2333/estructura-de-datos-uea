@@ -11,19 +11,17 @@
 
 ¡Bienvenidos al curso de **Estructura de Datos**!
 
-En esta asignatura exploraremos los fundamentos necesarios para organizar, almacenar y procesar información de manera eficiente mediante diversas estructuras de datos. Los conocimientos adquiridos permitirán desarrollar soluciones informáticas más robustas, optimizadas y escalables.
-
-A lo largo del curso combinaremos teoría y práctica para comprender cómo las estructuras de datos influyen directamente en el rendimiento de las aplicaciones y en la resolución de problemas computacionales.
+La asignatura de Estructura de Datos se centra en el estudio de técnicas y métodos para organizar, almacenar y manipular datos de manera eficiente en programas informáticos. Se exploran estructuras como arrays, listas enlazadas, pilas, colas, árboles y grafos, así como algoritmos asociados para la búsqueda, inserción, eliminación y ordenación de datos.Asimismo, articula la docencia con actividades de investigación formativa y/o vinculación con la sociedad.
 
 ---
 
 ## Objetivo General
 
-Desarrollar competencias para seleccionar, implementar y utilizar estructuras de datos adecuadas en la resolución de problemas informáticos, aplicando principios de programación y análisis de algoritmos.
+Aplicar las estructuras de datos abstractos y sus operaciones en programación para resolver eficazmente problemas de almacenamiento, ordenamiento y búsqueda de información, en el desarrollo académico y profesional
 
 ---
 
-## Unidades de Aprendizaje
+## Unidades
 
 ### UNIDAD 1: Tipos de Datos
 
